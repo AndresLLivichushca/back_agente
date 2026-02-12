@@ -1,0 +1,3 @@
+DATABASE_URL = "postgresql+psycopg2://postgres:jose12345@localhost:5432/proyecto_agente"
+
+OPENAI_API_KEY = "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"

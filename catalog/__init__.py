@@ -1,0 +1,1 @@
+from .catalog import get_product_by_intent

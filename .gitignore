@@ -1,0 +1,30 @@
+# Entornos
+.env
+.env.*
+venv/
+.env.dev
+
+# Python
+__pycache__/
+*.pyc
+
+# ML / modelos entrenados
+*.h5
+*.pt
+*.joblib
+mlruns/
+models/
+ml/models/checkpoints/
+ml/nlp/model/
+ml/stt/model/
+
+# Datos
+data/
+datasets/
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
